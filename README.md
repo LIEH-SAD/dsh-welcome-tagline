@@ -42,3 +42,6 @@ The default prompt asks for a warm, short Chinese welcome line. Any prompt works
 | `THIRD_PARTY_NOTICES.md` | MIT notice for the stock fish silhouette used in non-main embedded heroes |
 | `test/headline.test.mjs` | Node unit tests for the Host core |
 | `test/client-contract.test.mjs` | Registration/manifest contract test for the Client module |
+| `test/hero-scope.test.mjs` | Real React DOM mount test: main and embedded heroes together; only the main one requests and renders a generated headline |
+
+Run `npm install` once, then `npm test` to execute the suite.

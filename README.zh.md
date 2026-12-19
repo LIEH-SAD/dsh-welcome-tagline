@@ -42,3 +42,6 @@
 | `THIRD_PARTY_NOTICES.md` | 非主会话使用原版小鱼轮廓的 MIT 许可声明 |
 | `test/headline.test.mjs` | 宿主核心的 Node 单元测试 |
 | `test/client-contract.test.mjs` | 浏览器半模块注册契约测试 |
+| `test/hero-scope.test.mjs` | 真实 React DOM 挂载测试：主会话与嵌入式欢迎页同时挂载，只有主会话发起请求并渲染生成的标语 |
+
+运行测试前先执行一次 `npm install`，再运行 `npm test`。
