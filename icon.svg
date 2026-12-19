@@ -1,0 +1,12 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Welcome tagline">
+  <defs>
+    <linearGradient id="wt-bubble" x1="18" y1="9" x2="18" y2="29" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5B8DEF"/>
+      <stop offset="1" stop-color="#2F5BD5"/>
+    </linearGradient>
+  </defs>
+  <rect x="7" y="9" width="22" height="15" rx="5" fill="url(#wt-bubble)"/>
+  <path d="M11.6 22.5 10.9 28.2 16.3 23.5Z" fill="#2F5BD5"/>
+  <path d="M11.6 14.2h9.5M11.6 18h6.5" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95"/>
+  <path d="M27.4 4.8c.45 2.55 1.45 3.55 4 4-2.55.45-3.55 1.45-4 4-.45-2.55-1.45-3.55-4-4 2.55-.45 3.55-1.45 4-4Z" fill="#F5B94D"/>
+</svg>
